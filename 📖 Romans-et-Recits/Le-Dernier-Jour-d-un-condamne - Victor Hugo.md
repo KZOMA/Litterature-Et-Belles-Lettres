@@ -230,6 +230,12 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 
 **Sources :** [Préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Treccani — Filangieri et Grippa](https://www.treccani.it/enciclopedia/gaetano-filangieri_%28Il-Contributo-italiano-alla-storia-del-Pensiero%3A-Diritto%29/), [Treccani — Giuseppe Grippa](https://www.treccani.it/enciclopedia/giuseppe-grippa_%28Dizionario-Biografico%29/), [étude historique sur Michel-Ange et son entourage](https://www.persee.fr/doc/bec_0373-6237_1916_num_77_1_451136), [base AGON — querelle du Cid](https://obtic.huma-num.fr/agon/querelles/querelle-du-cid), [Académie française — Richelieu et l’Académie](https://www.academie-francaise.fr/celebration-du-350e-anniversaire-de-lacademie-francaise-richelieu-et-lacademie-francaise).
 
+### « Pas de bourreau où le geôlier suffit » (préface)
+
+> Pas de bourreau où le geôlier suffit.
+
+**Éclairage de lecture (assistant) :** Hugo soutient que l’emprisonnement suffit à protéger la société lorsqu’il permet d’empêcher un condamné de nuire. L’opposition entre le bourreau et le geôlier condense cet argument abolitionniste. La formulation elliptique (absence de verbe principal exprimé) renforce sa concision. Reformulation illustrative : « Pourquoi tuer un homme lorsqu’il suffit de l’enfermer ? »
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
@@ -314,6 +320,8 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 | **Jurisconsulte** | Nom ; vocabulaire juridique | Spécialiste savant du droit, qui l’étudie, l’interprète ou donne des consultations juridiques ; pas nécessairement magistrat. | Filangieri est un jurisconsulte. |
 | **[Antonomase](../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Antonomase.md)** | Nom féminin ; rhétorique | Figure consistant notamment à employer un nom propre pour désigner un type de personne ou, inversement, un nom commun pour désigner une personne. | Les Scudéry aux Corneille. |
 | **Ménagerie** | Nom féminin | Lieu où sont entretenus et rassemblés des animaux, notamment sauvages ou exotiques, souvent pour les présenter au public ; désigne aussi la collection de ces animaux. Au figuré, rassemblement de personnes turbulentes ou extravagantes, avec une nuance familière ou péjorative. Dérivé de ménage. | Louis XIV fit construire une ménagerie royale à Versailles. (Exemple illustratif.) |
+| **Geôlier** | Nom masculin ; féminin : geôlière | Personne chargée de garder et de surveiller les prisonniers. À distinguer du bourreau, chargé d’exécuter certaines sentences. | Pas de bourreau où le geôlier suffit. |
+| **Geôle** | Nom féminin | Ancien terme désignant une prison ou un cachot. | Le prisonnier demeure dans sa geôle. (Exemple illustratif.) |
 
 **Sources du vocabulaire de la préface :** [texte de Hugo](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française : paterne](https://www.dictionnaire-academie.fr/article/A9P0950), [fausset](https://www.dictionnaire-academie.fr/article/A9F0333), [désemplir](https://www.dictionnaire-academie.fr/article/A9D1814), [procureur (1835)](https://www.dictionnaire-academie.fr/article/A6P2448), [myriologie](https://fr.wiktionary.org/wiki/myriologie).
 
