@@ -17,6 +17,7 @@ La narratologie, la poétique et les genres littéraires restent complémentaire
 
 - [Antonomase](Antonomase.md) — figure de style jouant sur le nom.
 - [Syllogisme](Syllogisme.md) — raisonnement déductif à deux prémisses.
+- [Hyperbole](Hyperbole.md) — figure d’amplification par exagération.
 
 ## 🌱 Méthode
 

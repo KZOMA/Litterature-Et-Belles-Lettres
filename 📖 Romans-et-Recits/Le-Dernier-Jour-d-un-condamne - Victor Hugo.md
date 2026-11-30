@@ -246,6 +246,22 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 
 **Éclairage de lecture (assistant) :** Le copeau est un fragment de matière détaché par un outil. Hugo assimile métaphoriquement des fragments de discours judiciaires à des résidus de travail artisanal. Cette image dépréciative contribue au registre polémique : elle rabaisse la valeur des arguments qu’il combat. L’interprétation du rapprochement avec le menuisier est illustrative.
 
+### La rhétorique ampoulée et les mandarins (préface)
+
+> Rhétorique, ampoule, et néant que tout cela ! un coup d’épingle dans ces hyperboles, et vous les désenflez. Au fond de ce doucereux verbiage, vous ne trouvez que dureté de cœur, cruauté, barbarie, envie de prouver son zèle, nécessité de gagner ses honoraires. Taisez-vous, mandarins ! Sous la patte de velours du juge on sent les ongles du bourreau.
+
+**Éclairage de lecture (assistant) :** Hugo accuse les défenseurs judiciaires de la peine capitale de masquer la faiblesse de leurs arguments derrière un discours grandiloquent et une douceur affectée. Il présente leur ambition professionnelle et leurs intérêts matériels comme des motivations possibles : c’est sa charge polémique, non une constatation sur tous les magistrats.
+
+- « Rhétorique, ampoule, et néant » : accumulation nominale et exclamation qui rejettent le discours comme creux.
+- « Coup d’épingle » et « désenflez » : image métaphorique du discours artificiellement gonflé, dont un examen critique révèle la faiblesse.
+- « Doucereux verbiage » : abondance de paroles faussement bienveillantes.
+- « Taisez-vous, mandarins ! » : apostrophe polémique ; le titre des dignitaires de Chine impériale est employé figurativement pour viser des hommes investis d’autorité, sans référence à la langue chinoise.
+- « Patte de velours » et « ongles du bourreau » : métaphore animale et opposition entre douceur apparente et violence dissimulée, évoquant des griffes cachées.
+
+**Notion étudiée :** [Hyperbole](../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Hyperbole.md).
+
+Sources : [Préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française — ampoulé](https://www.dictionnaire-academie.fr/article/A9A1583), [Académie française — mandarin](https://www.dictionnaire-academie.fr/article/A9M0454), [CNRTL — doucereux](https://www.cnrtl.fr/definition/doucereux), [CNRTL — hyperbole](https://www.cnrtl.fr/definition/hyperbole).
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
@@ -341,6 +357,16 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 | **Copeaux de réquisitoire** | Expression métaphorique | Fragments d’argumentation du ministère public assimilés à des résidus de travail artisanal ; image dépréciative employée par Hugo pour rabaisser ces raisonnements. | Tous ces copeaux de réquisitoire. |
 | **Adjurer** | Verbe transitif ; registre soutenu et littéraire | Supplier quelqu’un avec insistance et solennité de faire ou de ne pas faire quelque chose, parfois en invoquant une valeur morale ou sacrée. Du latin *adjurare* (faire jurer, invoquer par serment). Synonymes : implorer, supplier, conjurer. Anglais : *to adjure*, *to implore*. | Je vous adjure, au nom de l’humanité, d’épargner cet homme. (Exemple illustratif.) |
 | **Vindicte publique** | Locution nominale féminine ; registre soutenu et juridique | Au sens juridique et historique, répression des crimes par la justice au nom de la société ; au sens courant, hostilité collective, indignation ou volonté de punir une personne. Du latin *vindicta* (vengeance, châtiment). Dans la préface, Hugo remet en question la justification du châtiment au nom de la société. [CNRTL](https://www.cnrtl.fr/definition/vindicte). | Au nom de la société à protéger, de la vindicte publique à assurer, des exemples à faire. (Hugo, préface de 1832.) |
+| **Rhétorique** | Nom féminin ; stylistique et argumentation | Art de s’exprimer et de persuader par le discours. Au sens péjoratif, recherche d’effets de langage au détriment du fond. | Rhétorique, ampoule, et néant que tout cela ! |
+| **Ampoule (ampoulé)** | Nom féminin ; adjectif associé ; sens littéraire ancien | Dans le passage, enflure du discours, emphase ou grandiloquence excessive. Un style ampoulé manque de naturel à force d’ornements. | Un discours ampoulé. (Exemple illustratif.) |
+| **Néant** | Nom masculin | Absence d’existence, de réalité ou de valeur ; ici, vide intellectuel et moral selon Hugo. | Rhétorique, ampoule, et néant que tout cela ! |
+| **Hyperbole** | Nom féminin ; figure de style | Exagération volontaire destinée à mettre en relief une idée ou un sentiment. Voir la [fiche dédiée](../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Hyperbole.md). | Je te l’ai dit mille fois. (Exemple illustratif.) |
+| **Désenfler** | Verbe transitif et intransitif | Faire diminuer ce qui est enflé ou gonflé ; au figuré, réduire une importance artificiellement exagérée. | Un coup d’épingle dans ces hyperboles, et vous les désenflez. |
+| **Doucereux** | Adjectif ; féminin : doucereuse | D’une douceur excessive, affectée, parfois insincère ou hypocrite. À distinguer de doux. | Une voix doucereuse. (Exemple illustratif.) |
+| **Verbiage** | Nom masculin ; péjoratif | Abondance de paroles inutiles ou creuses ; discours sans substance. | Au fond de ce doucereux verbiage. |
+| **Zèle** | Nom masculin | Ardeur, empressement et dévouement dans l’accomplissement d’une tâche ou la défense d’une cause. Excès de zèle : application excessive. | Envie de prouver son zèle. |
+| **Honoraires** | Nom masculin pluriel | Rémunération versée en contrepartie d’un service professionnel. Hugo emploie le terme dans sa dénonciation des intérêts professionnels des magistrats. | Nécessité de gagner ses honoraires. |
+| **Mandarin** | Nom masculin | Historiquement, fonctionnaire civil ou militaire de la Chine impériale. Au figuré et souvent péjoratif, personne exerçant une grande autorité grâce à ses titres ou sa fonction. Hugo vise les magistrats, non la langue chinoise. | Taisez-vous, mandarins ! |
 
 **Sources du vocabulaire de la préface :** [texte de Hugo](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française : paterne](https://www.dictionnaire-academie.fr/article/A9P0950), [fausset](https://www.dictionnaire-academie.fr/article/A9F0333), [désemplir](https://www.dictionnaire-academie.fr/article/A9D1814), [procureur (1835)](https://www.dictionnaire-academie.fr/article/A6P2448), [myriologie](https://fr.wiktionary.org/wiki/myriologie).
 
