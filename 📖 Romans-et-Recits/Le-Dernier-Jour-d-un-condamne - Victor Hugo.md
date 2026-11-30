@@ -240,6 +240,12 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 
 **Éclairage de lecture (assistant) :** L’expression renvoie aux raisonnements des magistrats du ministère public. Hugo conteste la justification de la peine capitale ; une conclusion logiquement valide ne rend pas ses prémisses vraies ni moralement justes. Voir la [fiche sur le syllogisme](../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Syllogisme.md). L’exemple de raisonnement présenté dans cette fiche est illustratif et non une citation de Hugo.
 
+### Les copeaux de réquisitoire (préface)
+
+> Tous ces copeaux de réquisitoire.
+
+**Éclairage de lecture (assistant) :** Le copeau est un fragment de matière détaché par un outil. Hugo assimile métaphoriquement des fragments de discours judiciaires à des résidus de travail artisanal. Cette image dépréciative contribue au registre polémique : elle rabaisse la valeur des arguments qu’il combat. L’interprétation du rapprochement avec le menuisier est illustrative.
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
@@ -254,7 +260,7 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 | **Bramer** | Verbe | Pousser le cri du cerf ; au figuré, crier ou se lamenter bruyamment. Hugo animalise ironiquement les orateurs. | La Chambre se mit à pleurer et à bramer (préface de 1832). |
 | **Procureur** | Nom masculin ; féminin : procureure | Magistrat du parquet (ministère public), qui représente les intérêts de la société, dirige les enquêtes pénales dans le cadre de ses compétences, décide notamment de l’opportunité des poursuites et requiert l’application de la loi. Il ne rend pas le jugement. Sous la monarchie, le procureur du roi exerce une fonction du ministère public au nom du roi. | Le procureur présente ses réquisitions. (Exemple illustratif.) |
 | **Procureur général** | Locution nominale | Haut magistrat du ministère public, notamment auprès d'une cour d'appel. Sous la monarchie, il représente les intérêts du roi et du public dans son ressort. Hugo souligne le contraste entre son ancienne pratique accusatrice et sa nouvelle compassion affichée. | Un ancien procureur général prend la parole à la Chambre. (Exemple illustratif.) |
-| **Réquisitoire** | Nom masculin | Acte ou discours du ministère public présentant ses arguments et ses demandes à la justice ; au figuré, discours d'accusation ou critique sévère. | Un réquisitoire contre l'injustice. (Exemple illustratif.) |
+| **Réquisitoire** | Nom masculin ; vocabulaire juridique | Discours ou écrit par lequel un magistrat du ministère public présente ses arguments et requiert l’application de la loi. Au figuré, discours ou texte dénonçant vigoureusement une personne, une institution ou une pratique. | Le procureur prononce son réquisitoire. Le Dernier Jour d’un condamné constitue un réquisitoire contre la peine de mort. (Exemples illustratifs.) |
 | **Harangueur** | Nom masculin | Personne qui prononce des discours publics, souvent solennels, enflammés ou longs ; parfois péjoratif. Ici, les orateurs sont comparés à des pleureuses. | Un harangueur prend la parole devant la foule. (Exemple illustratif.) |
 | **Désemplir** | Verbe | Se vider, perdre une partie de son contenu ou de ses occupants. Dans le texte, « désemplit » est au passé simple : les orateurs se succèdent sans interruption à la tribune. | La salle ne désemplit pas. (Exemple illustratif.) |
 | **Myriologie** | Nom féminin, très rare | Chant funèbre ou lamentation de deuil, notamment de tradition grecque. Hugo tourne les discours parlementaires en lamentations collectives. | Une myriologie accompagne le deuil. (Exemple illustratif.) |
@@ -331,6 +337,8 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 | **Syllogisme** | Nom masculin ; logique et rhétorique | Raisonnement déductif dont la conclusion découle de deux prémisses. La validité logique ne garantit pas la vérité des prémisses. Voir la [fiche dédiée](../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Syllogisme.md). | Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel. |
 | **Parquet** | Nom masculin ; vocabulaire juridique | Ensemble des magistrats du ministère public, notamment les procureurs et leurs substituts. Dans « les syllogismes de parquet », Hugo évoque les raisonnements judiciaires du ministère public. | Le parquet requiert l’application de la loi. |
 | **Prémisse** | Nom féminin ; logique | Proposition de départ d’un raisonnement à partir de laquelle une conclusion peut être déduite. | Tous les hommes sont mortels. (Prémisse majeure.) |
+| **Copeau** | Nom masculin ; pluriel : copeaux | Petit fragment de bois, de métal ou d’une autre matière détaché par un outil lors de son travail. Au figuré chez Hugo, fragment d’argumentation judiciaire présenté comme un débris sans valeur. | Le menuisier détache des copeaux en rabotant une planche. (Exemple illustratif.) |
+| **Copeaux de réquisitoire** | Expression métaphorique | Fragments d’argumentation du ministère public assimilés à des résidus de travail artisanal ; image dépréciative employée par Hugo pour rabaisser ces raisonnements. | Tous ces copeaux de réquisitoire. |
 
 **Sources du vocabulaire de la préface :** [texte de Hugo](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française : paterne](https://www.dictionnaire-academie.fr/article/A9P0950), [fausset](https://www.dictionnaire-academie.fr/article/A9F0333), [désemplir](https://www.dictionnaire-academie.fr/article/A9D1814), [procureur (1835)](https://www.dictionnaire-academie.fr/article/A6P2448), [myriologie](https://fr.wiktionary.org/wiki/myriologie).
 
