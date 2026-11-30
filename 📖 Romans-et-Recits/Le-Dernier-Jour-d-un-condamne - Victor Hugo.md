@@ -236,6 +236,10 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 
 **Éclairage de lecture (assistant) :** Hugo soutient que l’emprisonnement suffit à protéger la société lorsqu’il permet d’empêcher un condamné de nuire. L’opposition entre le bourreau et le geôlier condense cet argument abolitionniste. La formulation elliptique (absence de verbe principal exprimé) renforce sa concision. Reformulation illustrative : « Pourquoi tuer un homme lorsqu’il suffit de l’enfermer ? »
 
+### Les syllogismes de parquet (préface)
+
+**Éclairage de lecture (assistant) :** L’expression renvoie aux raisonnements des magistrats du ministère public. Hugo conteste la justification de la peine capitale ; une conclusion logiquement valide ne rend pas ses prémisses vraies ni moralement justes. Voir la [fiche sur le syllogisme](../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Syllogisme.md). L’exemple de raisonnement présenté dans cette fiche est illustratif et non une citation de Hugo.
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
@@ -324,6 +328,9 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 | **Geôle** | Nom féminin | Ancien terme désignant une prison ou un cachot. | Le prisonnier demeure dans sa geôle. (Exemple illustratif.) |
 | **Contrebandier** | Nom masculin ; féminin : contrebandière | Personne qui transporte, importe ou exporte clandestinement des marchandises en violation des interdictions ou des règles douanières, notamment pour échapper aux taxes. Les produits eux-mêmes ne sont pas nécessairement interdits. Activité : contrebande. Anglais : *smuggler*. À distinguer du trafiquant (commerce illicite au sens large) et du commerçant au noir (activité non déclarée). | Les contrebandiers traversaient les frontières pour vendre du tabac sans payer les droits de douane. (Exemple illustratif.) |
 | **En tapinois** | Locution adverbiale ; registre littéraire, vieilli | En cachette, furtivement, à la dérobée, sans attirer l’attention. Peut suggérer une dissimulation volontaire. Se faire en tapinois : se dérouler secrètement. De l’ancien français *tapir* (se cacher). Synonymes : en catimini, clandestinement. | Les négociations se firent en tapinois. (Exemple illustratif.) |
+| **Syllogisme** | Nom masculin ; logique et rhétorique | Raisonnement déductif dont la conclusion découle de deux prémisses. La validité logique ne garantit pas la vérité des prémisses. Voir la [fiche dédiée](../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Syllogisme.md). | Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel. |
+| **Parquet** | Nom masculin ; vocabulaire juridique | Ensemble des magistrats du ministère public, notamment les procureurs et leurs substituts. Dans « les syllogismes de parquet », Hugo évoque les raisonnements judiciaires du ministère public. | Le parquet requiert l’application de la loi. |
+| **Prémisse** | Nom féminin ; logique | Proposition de départ d’un raisonnement à partir de laquelle une conclusion peut être déduite. | Tous les hommes sont mortels. (Prémisse majeure.) |
 
 **Sources du vocabulaire de la préface :** [texte de Hugo](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française : paterne](https://www.dictionnaire-academie.fr/article/A9P0950), [fausset](https://www.dictionnaire-academie.fr/article/A9F0333), [désemplir](https://www.dictionnaire-academie.fr/article/A9D1814), [procureur (1835)](https://www.dictionnaire-academie.fr/article/A6P2448), [myriologie](https://fr.wiktionary.org/wiki/myriologie).
 
