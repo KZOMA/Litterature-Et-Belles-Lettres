@@ -276,6 +276,25 @@ Sources : [texte de la préface](https://fr.wikisource.org/wiki/Page%3AHugo_-_%C
 
 Sources : [texte de la conclusion](https://fr.wikisource.org/wiki/Page:Hugo_-_%C5%92uvres_compl%C3%A8tes,_Impr._nat.,_Roman,_tome_I.djvu/624), [Académie française — Victor Hugo et Dieu](https://www.academie-francaise.fr/victor-hugo-et-dieu-celebration-du-bicentenaire-de-la-naissance-de-victor-hugo).
 
+### Une comédie à propos d’une tragédie : repères avant lecture
+
+Cette préface dialoguée accompagnait la quatrième édition du roman et a été reprise en 1832. Les repères ci-dessous portent uniquement sur les désignations des personnages, sans révéler leurs interventions.
+
+| Personnage | Repère |
+| --- | --- |
+| Madame de Blinval | Nom à consonance aristocratique ; la particule ne prouve pas à elle seule une appartenance à la noblesse. |
+| Le chevalier | Titre ou désignation sociale, qui ne permet pas d’inférer une fonction de gardien. |
+| Ergaste | Nom propre masculin de tradition théâtrale, attesté notamment chez Molière et Marivaux ; pas un métier. |
+| Un poète élégiaque | Poète associé à l’expression de sentiments mélancoliques, tendres ou douloureux. |
+| Un philosophe | Personne qui examine les grandes questions de l’existence et de la pensée. |
+| Un gros monsieur / un monsieur maigre | Désignations physiques ; leur éventuelle fonction caricaturale reste à découvrir. |
+| Des femmes | Groupe de personnages. |
+| Un laquais | Domestique au service d’un maître. |
+
+**Repère littéraire :** un genre poétique (l’élégie) se distingue d’une forme métrique (l’alexandrin).
+
+Sources : [Texte de la comédie et note éditoriale](https://www.gutenberg.org/cache/epub/6838/pg6838-images.html), [CNRS — Ergaste, Molière21](https://moliere21.cnrs.fr/ergaste/), [Académie française — élégie](https://www.dictionnaire-academie.fr/article/A9E0753).
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
@@ -385,6 +404,12 @@ Sources : [texte de la conclusion](https://fr.wikisource.org/wiki/Page:Hugo_-_%C
 | **Bagne** | Nom masculin ; vocabulaire historique et pénitentiaire | Établissement où les condamnés subissaient notamment la peine des travaux forcés. Désigne aussi la peine elle-même et, au figuré, un lieu ou une activité extrêmement pénible. De l’italien *bagno* (bain). Anglais : *penal colony* ou *hard-labour prison*, selon le contexte. [Académie française](https://www.dictionnaire-academie.fr/article/A9B0104). | Ses hôpitaux qui remplaceront vos bagnes. (Préface de 1832.) |
 | **Bagnard** | Nom masculin ; féminin : bagnarde | Personne condamnée au bagne. | Un bagnard soumis aux travaux forcés. (Exemple illustratif.) |
 | **Forçat** | Nom masculin | Condamné aux travaux forcés. | Les forçats du bagne de Toulon. (Exemple illustratif.) |
+| **Élégiaque** | Adjectif ; poésie et littérature | Qui relève de l’élégie ou exprime des sentiments mélancoliques, tendres ou plaintifs. Anglais : *elegiac*. [Académie française](https://www.dictionnaire-academie.fr/article/A9E0752). | Un poète élégiaque. |
+| **Élégie** | Nom féminin ; genre poétique | Dans la tradition moderne, poème lyrique exprimant notamment la mélancolie, la douleur, le regret ou la tendresse. Dans l’Antiquité, le terme désigne aussi une forme métrique, le distique élégiaque, dont les sujets ne sont pas nécessairement tristes. Anglais : *elegy*. [CNRTL](https://www.cnrtl.fr/definition/élégie). | Une élégie sur l’absence d’un être aimé. (Exemple illustratif.) |
+| **Alexandrin** | Nom masculin ; versification française | Vers de douze syllabes métriques, traditionnellement divisé en deux hémistiches de six syllabes dans sa forme classique. Il s’agit d’une forme de vers, et non d’un genre poétique. | Une élégie peut être composée d’alexandrins. |
+| **Laquais** | Nom masculin ; historique et péjoratif au figuré | Domestique, souvent en livrée (uniforme de service), attaché au service d’un maître. Au figuré, personne qui se soumet servilement à une autre. Ce n’est pas un prisonnier. | Un laquais ; le laquais du pouvoir. (Second exemple figuré illustratif.) |
+| **Chevalier** | Nom masculin ; historique | Guerrier à cheval dans la tradition chevaleresque ; également titre de noblesse ou distinction honorifique selon les époques et les contextes. Le titre n’implique pas une fonction de gardien de prison. | Le chevalier. |
+| **Philosophe** | Nom masculin ou féminin | Personne qui étudie les questions fondamentales de l’existence, de la connaissance, de la morale et de la pensée, en s’appuyant notamment sur l’examen critique et l’argumentation. | Un philosophe. |
 
 **Sources du vocabulaire de la préface :** [texte de Hugo](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française : paterne](https://www.dictionnaire-academie.fr/article/A9P0950), [fausset](https://www.dictionnaire-academie.fr/article/A9F0333), [désemplir](https://www.dictionnaire-academie.fr/article/A9D1814), [procureur (1835)](https://www.dictionnaire-academie.fr/article/A6P2448), [myriologie](https://fr.wiktionary.org/wiki/myriologie).
 
