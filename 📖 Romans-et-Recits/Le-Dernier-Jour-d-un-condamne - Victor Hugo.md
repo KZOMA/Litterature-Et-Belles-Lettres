@@ -262,6 +262,14 @@ Les noms propres sont employés au pluriel comme types humains (antonomase). Hug
 
 Sources : [Préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française — ampoulé](https://www.dictionnaire-academie.fr/article/A9A1583), [Académie française — mandarin](https://www.dictionnaire-academie.fr/article/A9M0454), [CNRTL — doucereux](https://www.cnrtl.fr/definition/doucereux), [CNRTL — hyperbole](https://www.cnrtl.fr/definition/hyperbole).
 
+### Les hôpitaux qui remplaceront les bagnes (préface)
+
+> On regardera le crime comme une maladie, et cette maladie aura ses médecins qui remplaceront vos juges, ses hôpitaux qui remplaceront vos bagnes.
+
+**Éclairage de lecture (assistant) :** Hugo imagine une justice future qui cherche à remédier aux causes du crime et à réhabiliter plutôt qu’à seulement punir. Il développe une comparaison médicale, prolongée par un parallélisme entre médecins et juges, hôpitaux et bagnes. Il s’agit d’un idéal humaniste, non d’une affirmation médicale selon laquelle tout criminel serait malade. Les bagnes portuaires de Toulon, Brest et Rochefort existaient à l’époque de la rédaction.
+
+Sources : [texte de la préface](https://fr.wikisource.org/wiki/Page%3AHugo_-_%C5%92uvres_compl%C3%A8tes%2C_Impr._nat.%2C_Roman%2C_tome_I.djvu/624), [Académie française — bagne](https://www.dictionnaire-academie.fr/article/A9B0104).
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
@@ -368,6 +376,9 @@ Sources : [Préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2
 | **Honoraires** | Nom masculin pluriel | Rémunération versée en contrepartie d’un service professionnel. Hugo emploie le terme dans sa dénonciation des intérêts professionnels des magistrats. | Nécessité de gagner ses honoraires. |
 | **Mandarin** | Nom masculin | Historiquement, fonctionnaire civil ou militaire de la Chine impériale. Au figuré et souvent péjoratif, personne exerçant une grande autorité grâce à ses titres ou sa fonction. Hugo vise les magistrats, non la langue chinoise. | Taisez-vous, mandarins ! |
 | **Providence** | Nom féminin ; vocabulaire religieux, philosophique et littéraire | Selon certaines croyances, puissance divine qui gouverne le monde, veille sur les êtres humains et dirige les événements. Par extension, personne ou circonstance apportant un secours précieux. Du latin *providentia* (prévoyance). Adjectif : providentiel. Anglais : *Providence*. À distinguer du hasard et du destin : la Providence implique une volonté ou intelligence divine. | Il s’en remet à la Providence divine. Cette rencontre fut providentielle. (Exemples illustratifs.) |
+| **Bagne** | Nom masculin ; vocabulaire historique et pénitentiaire | Établissement où les condamnés subissaient notamment la peine des travaux forcés. Désigne aussi la peine elle-même et, au figuré, un lieu ou une activité extrêmement pénible. De l’italien *bagno* (bain). Anglais : *penal colony* ou *hard-labour prison*, selon le contexte. [Académie française](https://www.dictionnaire-academie.fr/article/A9B0104). | Ses hôpitaux qui remplaceront vos bagnes. (Préface de 1832.) |
+| **Bagnard** | Nom masculin ; féminin : bagnarde | Personne condamnée au bagne. | Un bagnard soumis aux travaux forcés. (Exemple illustratif.) |
+| **Forçat** | Nom masculin | Condamné aux travaux forcés. | Les forçats du bagne de Toulon. (Exemple illustratif.) |
 
 **Sources du vocabulaire de la préface :** [texte de Hugo](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française : paterne](https://www.dictionnaire-academie.fr/article/A9P0950), [fausset](https://www.dictionnaire-academie.fr/article/A9F0333), [désemplir](https://www.dictionnaire-academie.fr/article/A9D1814), [procureur (1835)](https://www.dictionnaire-academie.fr/article/A6P2448), [myriologie](https://fr.wiktionary.org/wiki/myriologie).
 
