@@ -37,7 +37,7 @@ Dans la préface de 1832 du *Dernier Jour d’un condamné*, l’expression « l
 
 Exemple illustratif, non citation : tout meurtrier mérite la mort ; cet homme est un meurtrier ; donc cet homme mérite la mort. La structure est valide, mais la prémisse majeure est un jugement normatif contestable. La validité logique ne suffit pas à établir la justice morale d'une décision.
 
-- [Fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
+- [Fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
 - [Préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face)
 
 ## 6. Ne pas confondre

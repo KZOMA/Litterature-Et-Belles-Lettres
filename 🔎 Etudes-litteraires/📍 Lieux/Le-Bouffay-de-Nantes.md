@@ -43,6 +43,6 @@ La référence de Hugo donne une réalité géographique et historique à son ar
 - [Comte de Chalais](../%F0%9F%91%A5%20Personnalites-historiques/Henri-de-Talleyrand-Comte-de-Chalais.md)
 - [Cardinal de Richelieu](../%F0%9F%91%A5%20Personnalites-historiques/Cardinal-de-Richelieu.md)
 - [Christophe Foucquet de Chalain](../%F0%9F%91%A5%20Personnalites-historiques/Christophe-Foucquet-de-Chalain.md)
-- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
+- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
 - Nantes Métropole, Patrimonia : [Ancien château du Bouffay](https://patrimonia.nantes.fr/fiches-encyclopediques/ancien-chateau-du-bouffay/), [Place du Bouffay](https://patrimonia.nantes.fr/fiches-encyclopediques/place-du-bouffay/), [Quartier du Bouffay](https://patrimonia.nantes.fr/fiches-encyclopediques/bouffay/), [Fortifications](https://patrimonia.nantes.fr/fiches-encyclopediques/fortifications/).
 - [Archives départementales de Loire-Atlantique](https://archives.loire-atlantique.fr/44/les-troubles-religieux-et-politiques-des-16e-au-18e-siecles/c_29008)

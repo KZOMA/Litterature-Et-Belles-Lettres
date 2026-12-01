@@ -44,7 +44,7 @@ Dans *Le Dernier Jour d’un condamné*, notamment dans sa préface de 1832, « 
 
 La place apparaît également dans *Notre-Dame de Paris* (1831), autre roman de Victor Hugo. Aucun épisode de ces œuvres n’est dévoilé ici.
 
-- [Fiche de lecture : Le Dernier Jour d’un condamné](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
+- [Fiche de lecture : Le Dernier Jour d’un condamné](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
 - [La France en 1829](../%F0%9F%8F%9B%EF%B8%8F%20Histoire-et-Contextes/La-France-en-1829.md)
 - [Bicêtre](Bicetre.md)
 

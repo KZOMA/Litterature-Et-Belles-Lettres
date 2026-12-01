@@ -39,7 +39,7 @@ Ne pas confondre l’établissement de Bicêtre, la commune du Kremlin-Bicêtre 
 
 ## 📚 Présence dans la littérature
 
-- Victor Hugo, *Le Dernier Jour d’un condamné* (1829), [fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md).
+- Victor Hugo, *Le Dernier Jour d’un condamné* (1829), [fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md).
 - [Cardinal de Richelieu](../%F0%9F%91%A5%20Personnalites-historiques/Cardinal-de-Richelieu.md), lié au projet du XVIIe siècle.
 
 ## 🔗 Sources et iconographie

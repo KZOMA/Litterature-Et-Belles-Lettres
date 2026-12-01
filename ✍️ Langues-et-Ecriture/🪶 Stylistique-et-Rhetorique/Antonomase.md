@@ -38,7 +38,7 @@ Exemples illustratifs, non citations d’œuvres. Les associations culturelles e
 
 Dans la préface de 1832 du *Dernier Jour d’un condamné*, Hugo oppose « les Joseph Grippa » aux « Filangieri », « les Torregiani » aux « Michel-Ange » et « les Scudéry » aux « Corneille ». Les noms propres au pluriel évoquent des types humains : des détracteurs et des personnes de talent. Il s’agit du jugement polémique de Hugo, non d’une description exhaustive des motivations historiques.
 
-[Lire notre fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md) · [Texte de la préface](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face)
+[Lire notre fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md) · [Texte de la préface](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face)
 
 ## 6. Ne pas confondre
 

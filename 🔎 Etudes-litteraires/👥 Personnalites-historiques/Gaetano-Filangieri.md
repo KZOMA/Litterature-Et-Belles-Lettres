@@ -22,7 +22,7 @@ Dans la préface de 1832, son nom devient le symbole du jurisconsulte de talent 
 
 ## 🔗 Liens et sources
 
-- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
+- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
 - [Préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face)
 - [Antonomase](../../%E2%9C%8D%EF%B8%8F%20Langues-et-Ecriture/%F0%9F%AA%B6%20Stylistique-et-Rhetorique/Antonomase.md)
 - [Giuseppe Grippa](Giuseppe-Grippa.md)

@@ -35,6 +35,8 @@ D'autres catégories pourront être ajoutées au fil des découvertes.
 
 **Chaque œuvre étudiée possède son propre fichier Markdown**, contenant mes impressions, ma compréhension et ce que j'en retiens.
 
+**Nomenclature des fiches du parcours :** `01 - Titre - Auteur.md`, `02 - Titre - Auteur.md`, etc. Le numéro correspond à l’ordre de lecture prévu, avec un zéro initial pour les neuf premières œuvres, afin de conserver le tri alphabétique. Les nouvelles œuvres du parcours poursuivent la numérotation.
+
 ## 🌱 Ma méthode
 
 **1. 🔎 Découvrir**

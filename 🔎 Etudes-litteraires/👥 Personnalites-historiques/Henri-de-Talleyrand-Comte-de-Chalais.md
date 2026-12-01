@@ -37,7 +37,7 @@ Le destin de Chalais éclaire la fragilité des positions à la cour de Louis XI
 - [Cardinal de Richelieu](Cardinal-de-Richelieu.md)
 - [Christophe Foucquet de Chalain](Christophe-Foucquet-de-Chalain.md)
 - [Le Bouffay de Nantes](../%F0%9F%93%8D%20Lieux/Le-Bouffay-de-Nantes.md)
-- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
+- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
 - [Larousse : Henri de Talleyrand, comte de Chalais](https://www.larousse.fr/encyclopedie/personnage/Henri_de_Talleyrand_comte_de_Chalais/112529)
 - [Archives départementales de Loire-Atlantique : troubles religieux et politiques](https://archives.loire-atlantique.fr/44/les-troubles-religieux-et-politiques-des-16e-au-18e-siecles/c_29008)
 - [Michel Duval, étude sur Foucquet de Chalain](https://doi.org/10.3406/rhmc.1957.2642)

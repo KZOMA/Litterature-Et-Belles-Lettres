@@ -42,7 +42,7 @@ Son ministère constitue une étape majeure du renforcement de la monarchie fran
 - [Christophe Foucquet de Chalain](Christophe-Foucquet-de-Chalain.md)
 - [Comte de Chalais](Henri-de-Talleyrand-Comte-de-Chalais.md)
 - [Le Bouffay de Nantes](../%F0%9F%93%8D%20Lieux/Le-Bouffay-de-Nantes.md)
-- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
+- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
 - [France Mémoire, Institut de France : Richelieu principal ministre de Louis XIII](https://www.france-memoire.fr/richelieu-principal-ministre-de-louis-xiii/)
 - [Larousse : cardinal de Richelieu](https://www.larousse.fr/dictionnaires/college/cardinal_de_Richelieu/35093)
 - [Académie française : Richelieu et l'Académie française](https://www.academie-francaise.fr/celebration-du-350e-anniversaire-de-lacademie-francaise-richelieu-et-lacademie-francaise)

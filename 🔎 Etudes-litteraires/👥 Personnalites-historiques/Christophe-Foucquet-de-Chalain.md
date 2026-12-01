@@ -35,7 +35,7 @@ Dans la [préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%8
 - [Cardinal de Richelieu](Cardinal-de-Richelieu.md)
 - [Comte de Chalais](Henri-de-Talleyrand-Comte-de-Chalais.md)
 - [Le Bouffay de Nantes](../%F0%9F%93%8D%20Lieux/Le-Bouffay-de-Nantes.md)
-- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
+- [Fiche de lecture de Victor Hugo](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md)
 - Michel Duval, [Le président Foucquet de Chalain et la Table de marbre du Parlement de Bretagne sous la Fronde](https://doi.org/10.3406/rhmc.1957.2642), *Revue d'histoire moderne et contemporaine*, 1957, p. 302–308 (notamment p. 303).
 - [Histoire parlementaire en Bretagne : commission de 1626](https://www.parlementdebretagne.org/histoire-parlementaire-en-bretagne/)
 - [BnF : Nicolas Fouquet, pour distinguer les deux personnages](https://catalogue.bnf.fr/ark:/12148/cb122981941)

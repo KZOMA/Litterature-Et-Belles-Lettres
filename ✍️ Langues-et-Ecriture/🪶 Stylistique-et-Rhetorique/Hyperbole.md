@@ -41,7 +41,7 @@ Victor Hugo, *Le Dernier Jour d’un condamné*, préface de 1832.
 
 Hugo désigne ici les exagérations rhétoriques de ses adversaires. L’image du coup d’épingle et du dégonflement constitue une métaphore : un examen critique ferait disparaître le prestige artificiel de leurs arguments. Le mot « hyperboles » nomme le procédé qu’il critique ; le coup d’épingle, lui, est une image métaphorique.
 
-[Notre fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md).
+[Notre fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md).
 
 ## 6. Ne pas confondre
 

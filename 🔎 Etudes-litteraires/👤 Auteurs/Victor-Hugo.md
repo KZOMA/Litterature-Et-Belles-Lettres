@@ -109,7 +109,7 @@ En 1832, la conclusion de la préface du *Dernier Jour d’un condamné* fait du
 
 Son codicille du 2 août 1883 indique : « Je refuse l’oraison de toutes les églises ; je demande une prière à toutes les âmes. » Il y affirme également sa croyance en Dieu.
 
-Sources : [Académie française, Victor Hugo et Dieu](https://www.academie-francaise.fr/victor-hugo-et-dieu-celebration-du-bicentenaire-de-la-naissance-de-victor-hugo), [colloque du Sénat, L'année Victor Hugo](https://www.senat.fr/colloques/colloque_victor_hugo/colloque_victor_hugo_mono.html), [fin de la préface de 1832](https://fr.wikisource.org/wiki/Page:Hugo_-_%C5%92uvres_compl%C3%A8tes,_Impr._nat.,_Roman,_tome_I.djvu/624). Voir aussi [notre fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md).
+Sources : [Académie française, Victor Hugo et Dieu](https://www.academie-francaise.fr/victor-hugo-et-dieu-celebration-du-bicentenaire-de-la-naissance-de-victor-hugo), [colloque du Sénat, L'année Victor Hugo](https://www.senat.fr/colloques/colloque_victor_hugo/colloque_victor_hugo_mono.html), [fin de la préface de 1832](https://fr.wikisource.org/wiki/Page:Hugo_-_%C5%92uvres_compl%C3%A8tes,_Impr._nat.,_Roman,_tome_I.djvu/624). Voir aussi [notre fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/01%20-%20Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md).
 
 ## 4. Parcours de lecture possible
 
