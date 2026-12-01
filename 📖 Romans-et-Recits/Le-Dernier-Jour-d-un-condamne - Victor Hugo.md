@@ -295,6 +295,14 @@ Cette préface dialoguée accompagnait la quatrième édition du roman et a ét�
 
 Sources : [Texte de la comédie et note éditoriale](https://www.gutenberg.org/cache/epub/6838/pg6838-images.html), [CNRS — Ergaste, Molière21](https://moliere21.cnrs.fr/ergaste/), [Académie française — élégie](https://www.dictionnaire-academie.fr/article/A9E0753).
 
+### Noblesse, chevalerie et mélancolie : précisions de lecture
+
+**Éclairage de lecture (assistant) :** noble désigne l’appartenance à la noblesse ; aristocrate peut, dans un sens élargi, désigner un membre d’une autre élite. Dans le contexte historique du texte, les deux mots sont souvent synonymes. Chevalier n’implique pas systématiquement une ascendance noble. L’accès à la chevalerie des hommes non nobles a varié selon le lieu et l’époque ; en France, au cours du XIIIe siècle, il devient plus étroitement réservé à la noblesse, avec des exceptions notamment royales. Le parcours page, écuyer, adoubement représente un modèle traditionnel, non universel. Le titre du personnage de la comédie ne permet pas de déduire son parcours réel. Ergaste est un nom propre et non une désignation générique.
+
+La mélancolie se distingue de la nostalgie : la première est une tristesse parfois diffuse ou contemplative, tandis que la seconde se rapporte notamment au regret d’un passé ou d’un lieu. La mélancolie est un thème fréquent du romantisme.
+
+Sources : [Musée de l’Armée — Le guide pour devenir chevalier](https://www.musee-armee.fr/magazine/le-guide-pour-devenir-chevalier.html), [Larousse — histoire de la chevalerie](https://www.larousse.fr/archives/histoire_de_france/page/230), [CNRTL — mélancolie](https://www.cnrtl.fr/definition/mélancolie), [CNRTL — nostalgie](https://www.cnrtl.fr/definition/nostalgie).
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
@@ -410,6 +418,15 @@ Sources : [Texte de la comédie et note éditoriale](https://www.gutenberg.org/c
 | **Laquais** | Nom masculin ; historique et péjoratif au figuré | Domestique, souvent en livrée (uniforme de service), attaché au service d’un maître. Au figuré, personne qui se soumet servilement à une autre. Ce n’est pas un prisonnier. | Un laquais ; le laquais du pouvoir. (Second exemple figuré illustratif.) |
 | **Chevalier** | Nom masculin ; historique | Guerrier à cheval dans la tradition chevaleresque ; également titre de noblesse ou distinction honorifique selon les époques et les contextes. Le titre n’implique pas une fonction de gardien de prison. | Le chevalier. |
 | **Philosophe** | Nom masculin ou féminin | Personne qui étudie les questions fondamentales de l’existence, de la connaissance, de la morale et de la pensée, en s’appuyant notamment sur l’examen critique et l’argumentation. | Un philosophe. |
+| **Aristocrate** | Nom masculin ou féminin | Membre d’une élite sociale privilégiée ; historiquement, souvent synonyme de noble. Dans un sens élargi, membre d’une élite intellectuelle, économique ou politique. | Une aristocratie intellectuelle. |
+| **Noble** | Nom et adjectif ; historique | Personne appartenant à la noblesse, statut acquis par naissance ou anoblissement selon les règles de l’époque. Ne désigne pas nécessairement un chevalier. | Un noble de naissance. |
+| **Roturier** | Nom et adjectif ; historique | Personne qui n’appartient pas à la noblesse. | Un bourgeois roturier. |
+| **Anoblissement** | Nom masculin ; historique | Acte ou processus par lequel une personne accède à la noblesse. | L’anoblissement accordé par le souverain. |
+| **Adoubement** | Nom masculin ; historique | Cérémonie conférant la dignité de chevalier. | L’adoubement d’un écuyer. |
+| **Page** | Nom masculin ; sens historique | Jeune garçon au service d’un seigneur, notamment formé aux usages de la cour. | Un page à la cour. |
+| **Écuyer** | Nom masculin ; sens historique | Dans le parcours chevaleresque, homme attaché au service d’un chevalier et susceptible de recevoir lui-même l’adoubement. Également titre ou fonction selon l’époque. | Un écuyer au service d’un chevalier. |
+| **Mélancolie** | Nom féminin ; littéraire et psychologique | Tristesse diffuse, parfois sans cause précise, pouvant s’accompagner de rêverie ou de méditation. N’implique ni souvenir du passé ni passivité. Anglais : *melancholy*. | Une mélancolie inexplicable à la tombée du jour. |
+| **Nostalgie** | Nom féminin | Regret ou désir mêlé de tristesse d’un passé, d’un lieu ou d’une situation dont on est éloigné. Anglais : *nostalgia*. | La nostalgie de l’enfance. |
 
 **Sources du vocabulaire de la préface :** [texte de Hugo](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2%80%99un_Condamn%C3%A9/Pr%C3%A9face), [Académie française : paterne](https://www.dictionnaire-academie.fr/article/A9P0950), [fausset](https://www.dictionnaire-academie.fr/article/A9F0333), [désemplir](https://www.dictionnaire-academie.fr/article/A9D1814), [procureur (1835)](https://www.dictionnaire-academie.fr/article/A6P2448), [myriologie](https://fr.wiktionary.org/wiki/myriologie).
 
