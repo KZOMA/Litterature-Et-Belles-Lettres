@@ -101,6 +101,16 @@ Les dates correspondent à la première publication, sauf indication contraire. 
 
 Hugo ne se réduit pas à son engagement : sa poésie intime, son imagination visuelle et ses interrogations métaphysiques constituent d'autres dimensions essentielles.
 
+### Foi, christianisme et spiritualité
+
+Hugo croit en Dieu, en l’âme et en la responsabilité morale. Son rapport au christianisme ne se confond cependant pas avec une adhésion durable aux doctrines ou aux institutions d’une Église. Selon une communication de l’Académie française (2002), il n’a pas été baptisé ; ses débuts sont marqués par Chateaubriand et l’imaginaire chrétien, sans que cela suffise à établir une conversion catholique.
+
+En 1832, la conclusion de la préface du *Dernier Jour d’un condamné* fait du Christ et de la croix des symboles de charité et de transformation de la justice. Après la mort de Léopoldine en 1843, sa quête spirituelle s’intensifie ; durant l’exil à Jersey, il participe à des séances de tables parlantes à partir de 1853. Il développe une spiritualité personnelle, ouverte aux interrogations métaphysiques, et critique les prétentions des institutions religieuses à détenir la vérité divine. Les qualificatifs « déiste » ou « panthéiste » éclairent certains aspects de sa pensée sans épuiser sa complexité.
+
+Son codicille du 2 août 1883 indique : « Je refuse l’oraison de toutes les églises ; je demande une prière à toutes les âmes. » Il y affirme également sa croyance en Dieu.
+
+Sources : [Académie française, Victor Hugo et Dieu](https://www.academie-francaise.fr/victor-hugo-et-dieu-celebration-du-bicentenaire-de-la-naissance-de-victor-hugo), [colloque du Sénat, L'année Victor Hugo](https://www.senat.fr/colloques/colloque_victor_hugo/colloque_victor_hugo_mono.html), [fin de la préface de 1832](https://fr.wikisource.org/wiki/Page:Hugo_-_%C5%92uvres_compl%C3%A8tes,_Impr._nat.,_Roman,_tome_I.djvu/624). Voir aussi [notre fiche de lecture](../../%F0%9F%93%96%20Romans-et-Recits/Le-Dernier-Jour-d-un-condamne%20-%20Victor%20Hugo.md).
+
 ## 4. Parcours de lecture possible
 
 | Étape | Œuvre | Intérêt |
