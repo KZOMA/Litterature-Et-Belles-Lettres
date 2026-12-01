@@ -270,6 +270,12 @@ Sources : [Préface de 1832](https://fr.wikisource.org/wiki/Le_Dernier_Jour_d%E2
 
 Sources : [texte de la préface](https://fr.wikisource.org/wiki/Page%3AHugo_-_%C5%92uvres_compl%C3%A8tes%2C_Impr._nat.%2C_Roman%2C_tome_I.djvu/624), [Académie française — bagne](https://www.dictionnaire-academie.fr/article/A9B0104).
 
+### Le Christ, la croix et la Providence : conclusion de la préface
+
+**Éclairage de lecture (assistant) :** Les expressions « Dieu reste », « La douce loi du Christ » et « La croix substituée au gibet » (15 mars 1832) montrent l'importance de la symbolique chrétienne dans l'idéal abolitionniste de Hugo. La croix rappelle le Christ exécuté et représente ici la charité et la miséricorde opposées au châtiment. Hugo distingue la croyance en Dieu du pouvoir des institutions religieuses. Ces références ne suffisent pas à établir une adhésion doctrinale au christianisme ; sa spiritualité personnelle évolue au cours de sa vie. Voir la [fiche de Victor Hugo](../%F0%9F%94%8E%20Etudes-litteraires/%F0%9F%91%A4%20Auteurs/Victor-Hugo.md#foi-christianisme-et-spiritualité).
+
+Sources : [texte de la conclusion](https://fr.wikisource.org/wiki/Page:Hugo_-_%C5%92uvres_compl%C3%A8tes,_Impr._nat.,_Roman,_tome_I.djvu/624), [Académie française — Victor Hugo et Dieu](https://www.academie-francaise.fr/victor-hugo-et-dieu-celebration-du-bicentenaire-de-la-naissance-de-victor-hugo).
+
 ## ✍️ Mots et expressions découverts
 
 <!-- Facultatif. -->
